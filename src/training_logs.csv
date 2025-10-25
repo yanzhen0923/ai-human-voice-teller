@@ -1,0 +1,2 @@
+round,n_estimators,train_samples,val_samples,train_ratio_human,val_ratio_human,auc_roc,auc_pr,precision_machine,recall_machine,f1_machine,train_time_sec,train_date
+3,100,15390,3848,7948:7442,1987:1861,0.7512,0.7467,0.6436,0.7356,0.6866,2.93,2025-10-25 19:12:43
